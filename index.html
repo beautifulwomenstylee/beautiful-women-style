@@ -41,5 +41,9 @@ footer a{color:#555}
 <p><a href="https://www.pinterest.com/beautifulwomenstylee/">Follow on Pinterest</a></p>
 </main>
 <footer>Beautiful Women Style © 2026</footer>
+<script>
+// Reference jaisa behavior: jo ad slot 8 second mein load na ho, usay chhupa do (khaali jagah na dikhe)
+setTimeout(function(){document.querySelectorAll('.ad-slot').forEach(function(s){if(!s.querySelector('iframe,img,ins')){s.style.display='none';}});},8000);
+</script>
 </body>
 </html>
