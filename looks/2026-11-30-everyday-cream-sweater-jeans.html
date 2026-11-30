@@ -39,5 +39,9 @@ footer a{color:#555}
 <p><a href="../">← Back to all looks</a></p>
 </main>
 <footer><a href="https://www.pinterest.com/beautifulwomenstylee/">Pinterest</a><br>© 2026 Beautiful Women Style</footer>
+<script>
+// Reference jaisa behavior: jo ad slot 8 second mein load na ho, usay chhupa do (khaali jagah na dikhe)
+setTimeout(function(){document.querySelectorAll('.ad-slot').forEach(function(s){if(!s.querySelector('iframe,img,ins')){s.style.display='none';}});},8000);
+</script>
 </body>
 </html>
